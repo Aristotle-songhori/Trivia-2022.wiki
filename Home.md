@@ -2,6 +2,8 @@ Welcome to the Trivia-2022 wiki!
 
 ![image](https://user-images.githubusercontent.com/107216881/179190459-b90ee73f-809f-485d-87f0-ca403bafa89b.png)
 
+![image](https://user-images.githubusercontent.com/107216881/179190816-f04bd9da-e4ed-4b22-82d6-a5c2415a0fd4.png)
+
 
 ![image](https://user-images.githubusercontent.com/107216881/179190501-e60f87b5-f9fb-4043-b816-e4b925fddff2.png)
 
